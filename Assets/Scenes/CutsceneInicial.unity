@@ -7719,8 +7719,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278518015
-  m_fontColor: {r: 1, g: 0, b: 0.02133751, a: 1}
+    rgba: 4278251775
+  m_fontColor: {r: 1, g: 0.9406364, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -8487,7 +8487,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000013301, y: 43}
+  m_AnchoredPosition: {x: -0.000013301, y: 47}
   m_SizeDelta: {x: 947.947, y: 324.1154}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1680905305
@@ -8510,11 +8510,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Certa noite, um historiador obcecado por Leonardo da Vinci, come\xE7a
-    a ouvir vozes estranhas que revelam um segredo: um projeto inacabado de Da Vinci
-    estaria escondido em um museu hist\xF3rico rec\xE9m-inaugurado.\n\nEsse projeto
-    caiu em m\xE3os erradas, ent\xE3o voc\xEA deve recupera-lo antes que o segredo
-    seja descoberto."
+  m_text: "Certa noite, um historiador fascinado pela vida e pelas obras de Leonardo
+    da Vinci come\xE7a a ouvir vozes misteriosas que o conduzem a uma descoberta
+    inesperada: um projeto inacabado do lend\xE1rio inventor estaria escondido em
+    um museu hist\xF3rico rec\xE9m-inaugurado.\n\nAo descobrir que o projeto caiu
+    em m\xE3os erradas, ele decide invadir o museu durante a noite para recuper\xE1-lo."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 45ca2e1225725ac4a81c865c408b93a4, type: 2}
   m_sharedMaterial: {fileID: -7181550369130723100, guid: 45ca2e1225725ac4a81c865c408b93a4, type: 2}
@@ -10336,7 +10336,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0013213335, y: -251.13997}
+  m_AnchoredPosition: {x: 0.0013213335, y: -260}
   m_SizeDelta: {x: 281.552, y: 46.001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1991753162

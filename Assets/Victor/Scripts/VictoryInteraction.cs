@@ -1,17 +1,22 @@
+
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using System.Collections;
 
 public class VictoryInteraction : MonoBehaviour
 {
-    [Header("Interação")]
+    [Header("InteraÃ§Ã£o")]
     [SerializeField] private Camera playerCamera;
     [SerializeField] private float distancia = 3f;
 
-    [Header("Painel de Vitória")]
-    [SerializeField] private CanvasGroup victoryPanel;
-    [SerializeField] private float fadeDuration = 1f;
+    [Header("Fade")]
+    [SerializeField] private CanvasGroup blackScreen;
+    [SerializeField] private float fadeDuration = 1.5f;
 
-    [Header("Controle da Câmera")]
+    [Header("Cena Final")]
+    [SerializeField] private string cenaFinal;
+
+    [Header("Controle do Jogador")]
     [SerializeField] private MonoBehaviour cameraScript;
 
     private bool venceu = false;
@@ -38,44 +43,37 @@ public class VictoryInteraction : MonoBehaviour
         {
             if (hit.transform == transform)
             {
-                StartCoroutine(MostrarVitoria());
+                StartCoroutine(IniciarCutscene());
             }
         }
     }
 
-    private IEnumerator MostrarVitoria()
+    private IEnumerator IniciarCutscene()
     {
         venceu = true;
 
-        // Congela o jogo
-        Time.timeScale = 0f;
-
-        // Para a câmera
         if (cameraScript != null)
             cameraScript.enabled = false;
 
-        // Libera o mouse
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
-        // Ativa o painel
-        victoryPanel.gameObject.SetActive(true);
-
-        // Começa invisível
-        victoryPanel.alpha = 0f;
+        blackScreen.gameObject.SetActive(true);
+        blackScreen.alpha = 0f;
 
         float tempo = 0f;
 
-        // Fade-in
         while (tempo < fadeDuration)
         {
-            tempo += Time.unscaledDeltaTime;
+            tempo += Time.deltaTime;
 
-            victoryPanel.alpha = Mathf.Clamp01(tempo / fadeDuration);
+            blackScreen.alpha = Mathf.Clamp01(tempo / fadeDuration);
 
             yield return null;
         }
 
-        victoryPanel.alpha = 1f;
+        blackScreen.alpha = 1f;
+
+        SceneManager.LoadScene(cenaFinal);
     }
 }

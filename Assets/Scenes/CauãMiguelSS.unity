@@ -172347,7 +172347,7 @@ Transform:
   m_GameObject: {fileID: 5773909371437296449}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: 0.7071068, w: 0}
-  m_LocalPosition: {x: 1.031, y: -0.68710995, z: 0.44618607}
+  m_LocalPosition: {x: -1.659, y: -0.68710995, z: 0.446}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -187774,8 +187774,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VictoryInteraction
   playerCamera: {fileID: 814069846063436568}
   distancia: 5
-  victoryPanel: {fileID: 1805557384}
+  blackScreen: {fileID: 575286566}
   fadeDuration: 2
+  cenaFinal: CutsceneFinal
   cameraScript: {fileID: 778861031898363231}
 --- !u!33 &3821442529759550805
 MeshFilter:
@@ -197391,8 +197392,8 @@ MonoBehaviour:
     e mec\xE2nica \xE0 tecnologia militar, contribuindo para o desenvolvimento de
     ideias que influenciaram a evolu\xE7\xE3o das armas de artilharia."
   dialogueAfterClose:
-  - "da Vinci: Por mais simples que seja esse canh\xE3o poderia mudar o rumo de qualquer
-    guerra."
+  - "da Vinci: Por mais simples que seja, esse canh\xE3o poderia mudar o rumo de
+    qualquer guerra."
 --- !u!1 &4397256312410346401
 GameObject:
   m_ObjectHideFlags: 0
