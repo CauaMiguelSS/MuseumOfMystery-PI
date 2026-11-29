@@ -33,8 +33,8 @@ public class DoorLock : MonoBehaviour
     [SerializeField]
     private string[] dialogueOnUnlock =
     {
-        "Leonardo: Muito bem... você encontrou a chave.",
-        "Leonardo: Mas este é apenas o primeiro segredo deste museu."
+        "Leonardo: Muito bem... vocï¿½ encontrou a chave.",
+        "Leonardo: Mas este ï¿½ apenas o primeiro segredo deste museu."
     };
 
     private bool isUnlocked;
@@ -97,12 +97,13 @@ public class DoorLock : MonoBehaviour
 
         if (item == null)
         {
-            Debug.Log("ERRO: Nenhum item está sendo segurado.");
+            lockSound?.Play();
+            Debug.Log("Nenhum item estÃ¡ sendo segurado.");
             return;
         }
 
         Debug.Log("Item encontrado: " + item.itemID);
-        Debug.Log("Item necessário: " + requiredItemID);
+        Debug.Log("Item necessÃ¡rio: " + requiredItemID);
 
         if (item.itemID != requiredItemID)
         {
@@ -126,7 +127,7 @@ public class DoorLock : MonoBehaviour
             }
             else
             {
-                Debug.LogError("DoorAnimator não foi atribuído!");
+                Debug.LogError("DoorAnimator nï¿½o foi atribuï¿½do!");
             }
         }
         else if (lockType == LockType.GlassBox)
@@ -134,7 +135,7 @@ public class DoorLock : MonoBehaviour
             if (glassBox != null)
                 glassBox.LockUnlocked();
             else
-                Debug.LogError("GlassBox não foi atribuído!");
+                Debug.LogError("GlassBox nï¿½o foi atribuï¿½do!");
         }
 
         if (dialogueManager != null)

@@ -11,8 +11,9 @@ public class CutsceneManager : MonoBehaviour
     [Header("Carro")]
     public Animator carAnimator;
     public AnimationClip carAnimation;
+    public AudioSource carSound;
 
-    [Header("Transição")]
+    [Header("TransiÃ§Ã£o")]
     public FadeEffect fadeEffect;
 
     private bool started;
@@ -22,6 +23,10 @@ public class CutsceneManager : MonoBehaviour
         if (started) return;
 
         started = true;
+
+        if (carSound != null)
+            carSound.Play();
+
         StartCoroutine(PlayCutscene());
     }
 
@@ -33,6 +38,7 @@ public class CutsceneManager : MonoBehaviour
         {
             time += Time.deltaTime;
             textGroup.alpha = 1f - (time / textFadeDuration);
+
             yield return null;
         }
 
@@ -40,7 +46,9 @@ public class CutsceneManager : MonoBehaviour
 
         carAnimator.Play(carAnimation.name, 0, 0f);
 
-        yield return new WaitForSeconds(carAnimation.length);
+        yield return new WaitUntil(() =>
+            !carSound.isPlaying
+        );
 
         fadeEffect.StartFade();
     }
