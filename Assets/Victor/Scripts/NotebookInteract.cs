@@ -10,6 +10,10 @@ public class NotebookInteract : MonoBehaviour
     public FirstPersonController playerController;
     public DialogueManager dialogueManager;
 
+    [Header("Sound")]
+    public AudioSource audioSource;
+    public AudioClip somAbrirNotebook;
+
     [Header("Dialogue")]
     [TextArea(2, 4)]
     public string[] dialogueOnClose;
@@ -85,6 +89,9 @@ public class NotebookInteract : MonoBehaviour
             return;
 
         aberto = true;
+
+        if (audioSource != null && somAbrirNotebook != null)
+            audioSource.PlayOneShot(somAbrirNotebook);
 
         painelNotebook?.SetActive(true);
         HideInteraction();

@@ -10,6 +10,10 @@ public class InteractableNote : MonoBehaviour
     public FirstPersonController playerController;
     public DialogueManager dialogueManager;
 
+    [Header("Sound")]
+    public AudioSource audioSource;
+    public AudioClip somAbrirNota;
+
     [Header("Nota")]
     [TextArea]
     public string noteText;
@@ -25,6 +29,10 @@ public class InteractableNote : MonoBehaviour
     {
         notePanel.SetActive(true);
         noteTextUI.text = noteText;
+
+        // Tocar som ao abrir a nota
+        if (audioSource != null && somAbrirNota != null)
+            audioSource.PlayOneShot(somAbrirNota);
 
         IsAnyNoteOpen = true;
 
