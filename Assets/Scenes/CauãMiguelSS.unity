@@ -203305,6 +203305,7 @@ MonoBehaviour:
   dialogueManager: {fileID: 86011019}
   audioSource: {fileID: 1956604154}
   pickupSound: {fileID: 8300000, guid: 571a98609207583459ae2158de98084b, type: 3}
+  dropSound: {fileID: 8300000, guid: 571a98609207583459ae2158de98084b, type: 3}
 --- !u!33 &4850016706656582456
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -233186,8 +233187,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
-  audioSource: {fileID: 0}
-  somAbrirNota: {fileID: 0}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "Leonardo da Vinci dedicou parte de seus estudos \xE0 observa\xE7\xE3o
     de f\xF3sseis e forma\xE7\xF5es rochosas, buscando compreender como os restos
     de seres vivos poderiam estar presentes no interior das montanhas. Suas observa\xE7\xF5es
@@ -268814,8 +268815,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 0}
-  audioSource: {fileID: 0}
-  somAbrirNota: {fileID: 0}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "A Mona Lisa \xE9 uma das obras mais famosas de Leonardo da Vinci, pintada
     no in\xEDcio do s\xE9culo XVI. Conhecida pelo seu sorriso enigm\xE1tico e pelo
     uso do sfumato, a pintura demonstra a habilidade de Leonardo em representar detalhes,
