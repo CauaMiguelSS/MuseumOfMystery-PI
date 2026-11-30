@@ -140210,8 +140210,8 @@ MonoBehaviour:
   doorAnimator: {fileID: 0}
   glassBox: {fileID: 6919743441115238897}
   dialogueManager: {fileID: 86011019}
-  lockSound: {fileID: 0}
-  unlockSound: {fileID: 0}
+  lockSound: {fileID: 3650137879007893431}
+  unlockSound: {fileID: 3650137879007893431}
   dialogueOnUnlock:
   - "da Vinci: Estou impressionado, voc\xEA est\xE1 indo bem!"
 --- !u!4 &1384559628175645247
@@ -196435,8 +196435,8 @@ MonoBehaviour:
   doorAnimator: {fileID: 0}
   glassBox: {fileID: 6919743441115238897}
   dialogueManager: {fileID: 86011019}
-  lockSound: {fileID: 0}
-  unlockSound: {fileID: 0}
+  lockSound: {fileID: 3650137879007893431}
+  unlockSound: {fileID: 3650137879007893431}
   dialogueOnUnlock:
   - "da Vinci: \xD3timo!"
   - 'da Vinci: Falta pouco agora.'
@@ -203024,7 +203024,7 @@ MonoBehaviour:
   distance: 5
   holdPoint: {fileID: 7169512210155952518}
   playerCamera: {fileID: 814069846063436568}
-  dialogueManager: {fileID: 0}
+  dialogueManager: {fileID: 86011019}
   audioSource: {fileID: 1956604154}
   pickupSound: {fileID: 8300000, guid: 571a98609207583459ae2158de98084b, type: 3}
 --- !u!33 &4850016706656582456
@@ -279942,8 +279942,8 @@ MonoBehaviour:
   doorAnimator: {fileID: 0}
   glassBox: {fileID: 6919743441115238897}
   dialogueManager: {fileID: 86011019}
-  lockSound: {fileID: 0}
-  unlockSound: {fileID: 0}
+  lockSound: {fileID: 3650137879007893431}
+  unlockSound: {fileID: 3650137879007893431}
   dialogueOnUnlock:
   - "da Vinci: Muito bem, voc\xEA est\xE1 quase l\xE1."
 --- !u!1 &9051949000145963092
