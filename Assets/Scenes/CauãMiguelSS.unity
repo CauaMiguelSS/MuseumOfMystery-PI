@@ -25273,7 +25273,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 151389cce163b4547b39472158e07f3d, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.35
+  m_Volume: 0.104
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -27162,6 +27162,135 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 513185076}
   m_Mesh: {fileID: -9174925048061208863, guid: 771e5d252b4bbee44a1d67c28e7c1e46, type: 3}
+--- !u!1 &514293680
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 514293682}
+  - component: {fileID: 514293681}
+  m_Layer: 0
+  m_Name: Paper
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &514293681
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 514293680}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.464
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &514293682
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 514293680}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 940815123}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &515365548
 GameObject:
   m_ObjectHideFlags: 0
@@ -37754,6 +37883,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose: []
   distanciaInteracao: 4
 --- !u!114 &694726011
@@ -38025,6 +38156,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose: []
   distanciaInteracao: 4
 --- !u!114 &700645905
@@ -52648,6 +52781,8 @@ Transform:
   - {fileID: 483123334}
   - {fileID: 771895432}
   - {fileID: 1428070202}
+  - {fileID: 514293682}
+  - {fileID: 2118369663}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &942410327
@@ -65645,6 +65780,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose: []
   distanciaInteracao: 4
 --- !u!114 &1221720946
@@ -101267,6 +101404,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose:
   - "da Vinci: Interessante, \xE9 um \xF3timo desafio!"
   - "da Vinci: Vamos ver se voc\xEA conhecesse um pouco da minha hist\xF3ria e minhas
@@ -106638,6 +106777,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose: []
   distanciaInteracao: 4
 --- !u!114 &1982962617
@@ -110848,6 +110989,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose:
   - "da Vinci: Esses mecanismos s\xE3o completamente novos para mim"
   - 'da Vinci: Mas me parecem familiares...'
@@ -114327,6 +114470,135 @@ Transform:
   - {fileID: 2018825036}
   m_Father: {fileID: 508321424}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2118369662
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2118369663}
+  - component: {fileID: 2118369664}
+  m_Layer: 0
+  m_Name: Ipad
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2118369663
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2118369662}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 940815123}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &2118369664
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2118369662}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.459
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &2119458357
 GameObject:
   m_ObjectHideFlags: 0
@@ -129871,6 +130143,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose:
   - "da Vinci: Isso esclarece a situa\xE7\xE3o do museu consideravelmente!"
   - "da Vinci: Essa sala ainda est\xE1 em constru\xE7\xE3o, vamos procurar pelas
@@ -185621,8 +185895,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VictoryInteraction
   playerCamera: {fileID: 814069846063436568}
   distancia: 5
-  victoryPanel: {fileID: 0}
+  blackScreen: {fileID: 0}
   fadeDuration: 2
+  cenaFinal: 
   cameraScript: {fileID: 778861031898363231}
 --- !u!33 &3821442529759550805
 MeshFilter:
@@ -194973,6 +195248,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "O canh\xE3o de Leonardo da Vinci foi desenvolvido durante o Renascimento
     como uma proposta para melhorar as armas de fogo utilizadas em guerras. Da Vinci
     estudou mecanismos que permitiam aumentar a velocidade de recarga e a efici\xEAncia
@@ -200401,6 +200678,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "O Ornit\xF3ptero de Leonardo da Vinci foi um projeto de m\xE1quina voadora
     desenvolvido por volta de 1485, inspirado no movimento das asas dos p\xE1ssaros.
     Seu objetivo era permitir que um ser humano voasse por meio de asas mec\xE2nicas
@@ -207376,6 +207655,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "O Morteiro de Leonardo da Vinci foi um projeto de artilharia militar
     desenvolvido durante o Renascimento, inspirado nas armas utilizadas em conflitos
     da \xE9poca. Seu objetivo era lan\xE7ar proj\xE9teis em trajet\xF3rias curvas,
@@ -214720,6 +215001,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "A Besta Gigante de Leonardo da Vinci foi um projeto criado por volta
     de 1488, inspirado nas armas de cerco utilizadas durante o Renascimento. Seu
     objetivo era aumentar o alcance e a for\xE7a dos disparos, utilizando uma grande
@@ -232903,6 +233186,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 0}
+  somAbrirNota: {fileID: 0}
   noteText: "Leonardo da Vinci dedicou parte de seus estudos \xE0 observa\xE7\xE3o
     de f\xF3sseis e forma\xE7\xF5es rochosas, buscando compreender como os restos
     de seres vivos poderiam estar presentes no interior das montanhas. Suas observa\xE7\xF5es
@@ -243716,6 +244001,8 @@ MonoBehaviour:
   interactionText: {fileID: 2010542665}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 514293681}
+  somAbrirNotebook: {fileID: 8300000, guid: 37ae42376ab24f647b71cd4ac76b369c, type: 3}
   dialogueOnClose: []
   distanciaInteracao: 4
 --- !u!1 &7138693644031368263
@@ -250757,6 +251044,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 86011019}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "O Tanque de Leonardo da Vinci foi um projeto militar criado por Leonardo
     da Vinci por volta de 1487, durante o Renascimento. Seu objetivo era construir
     um ve\xEDculo blindado capaz de transportar soldados e atacar os inimigos, sendo
@@ -255054,6 +255343,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 0}
+  audioSource: {fileID: 2118369664}
+  somAbrirNota: {fileID: 8300000, guid: af99ad6b8e404dc4a8d36aac1dc20ad7, type: 3}
   noteText: "Leonardo da Vinci desenvolveu estudos sobre uma m\xE1quina voadora conhecida
     como helic\xF3ptero de Da Vinci, tamb\xE9m chamada de parafuso a\xE9reo. Seu
     projeto consistia em uma estrutura com uma grande h\xE9lice em formato espiral,
@@ -268523,6 +268814,8 @@ MonoBehaviour:
   noteTextUI: {fileID: 2623171069731581451}
   playerController: {fileID: 778861031898363231}
   dialogueManager: {fileID: 0}
+  audioSource: {fileID: 0}
+  somAbrirNota: {fileID: 0}
   noteText: "A Mona Lisa \xE9 uma das obras mais famosas de Leonardo da Vinci, pintada
     no in\xEDcio do s\xE9culo XVI. Conhecida pelo seu sorriso enigm\xE1tico e pelo
     uso do sfumato, a pintura demonstra a habilidade de Leonardo em representar detalhes,
