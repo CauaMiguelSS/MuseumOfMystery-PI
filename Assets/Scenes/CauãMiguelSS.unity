@@ -185621,9 +185621,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VictoryInteraction
   playerCamera: {fileID: 814069846063436568}
   distancia: 5
-  blackScreen: {fileID: 575286566}
+  victoryPanel: {fileID: 0}
   fadeDuration: 2
-  cenaFinal: CutsceneFinal
   cameraScript: {fileID: 778861031898363231}
 --- !u!33 &3821442529759550805
 MeshFilter:
@@ -203345,8 +203344,8 @@ Light:
   m_Color: {r: 1, g: 0.9173879, b: 0.6650944, a: 1}
   m_Intensity: 5
   m_Range: 40
-  m_SpotAngle: 45.042717
-  m_InnerSpotAngle: 40.00248
+  m_SpotAngle: 70
+  m_InnerSpotAngle: 29.708786
   m_CookieSize: 10
   m_Shadows:
     m_Type: 1
