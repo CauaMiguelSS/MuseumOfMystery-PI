@@ -14,6 +14,7 @@ public class PlayerPickup : MonoBehaviour
     [Header("Pickup Sound")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip pickupSound;
+    [SerializeField] private AudioClip dropSound;
 
     private ItemPickup heldItem;
 
@@ -161,6 +162,10 @@ public class PlayerPickup : MonoBehaviour
         item.col.enabled = true;
 
         heldItem = null;
+
+        // Som ao dropar o item
+        if (audioSource != null && dropSound != null)
+            audioSource.PlayOneShot(dropSound);
 
         IniciarDialogo(falas);
 
