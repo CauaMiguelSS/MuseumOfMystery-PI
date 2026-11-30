@@ -16,7 +16,8 @@ public class TV : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        tvInteraction.EnterTV();
+        if (tvInteraction != null)
+            tvInteraction.EnterTV();
     }
 
     public void ShowOutline()

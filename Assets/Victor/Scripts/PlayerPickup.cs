@@ -20,7 +20,7 @@ public class PlayerPickup : MonoBehaviour
 
     private void Update()
     {
-        if (DialogueManager.IsPlaying || InteractableNote.IsAnyNoteOpen)
+        if (InteractableNote.IsAnyNoteOpen)
             return;
 
         if (Input.GetKeyDown(KeyCode.E))

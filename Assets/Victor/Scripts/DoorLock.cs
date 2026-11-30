@@ -48,7 +48,7 @@ public class DoorLock : MonoBehaviour
 
     private void Update()
     {
-        if (isUnlocked || playerCamera == null || DialogueManager.IsPlaying)
+        if (isUnlocked || playerCamera == null)
         {
             HideInteraction();
             return;

@@ -36,11 +36,8 @@ public class NotebookInteract : MonoBehaviour
 
     private void Update()
     {
-        if (aberto || playerCamera == null || DialogueManager.IsPlaying)
-        {
-            HideInteraction();
+        if (DialogueManager.IsPlaying)
             return;
-        }
 
         if (Physics.Raycast(
             playerCamera.transform.position,
