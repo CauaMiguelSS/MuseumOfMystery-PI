@@ -7120,8 +7120,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneFadeIn
   blackScreen: {fileID: 575286566}
-  playerMovement: {fileID: 778861031898363231}
   fadeTime: 3
+  playerMovement: {fileID: 778861031898363231}
 --- !u!4 &128920835
 Transform:
   m_ObjectHideFlags: 0
@@ -30927,7 +30927,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &575286563
 RectTransform:
   m_ObjectHideFlags: 0
