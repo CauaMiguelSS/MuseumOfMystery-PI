@@ -2741,17 +2741,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Assets\n-vhs: - Leonardo da Vinci e a Dama com Arminho | canal:L\xE1 Vem
-    a Professora\n-Hintze Hall 3D Model - by artfletch\n-Key by Gektark\n-PSX Shader
-    Kit - by Unity Assets Store\n-Modular Railing 01 3D model - by Console Art Cybernetic\n-Room_99MB
-    3D Model - by Mehdi Shahsavan\n-Da Vinci's - Flying Machine 3D Model - by vanessalani\n-Personal
-    Mona Lisa 3D Model - by Thomas Flynn\n-Ribauldequin (Da Vinci) 3D Model - by
-    Taylor\n-Da Vinci's Cannon 3D Model - by Dominik Bia\u0142y\n-Da Vinci Bust at
-    Powerscourt Gardens 3D Model - by jovrnalism\r\n-Gothic Window 3D Model - by
-    M\xE1rio Mendes\n-Waiting Chair 3D Model - by creative_beast\n-VHS 3D Model -
-    by Terizmeh\n-TV , Old TV , Retro TV 3D Model - by Denys Hroshko\n-Boxes 3D Model
-    - by Hamidreza Oloumi\n\nAgradecimentos Especiais \n- Unity Assets Store\n- Sketch
-    Fab\n- Mixamo\n- Free Sound\n- Itch Io"
+  m_text: "Assets:\n-vhs: - Leonardo da Vinci e a Dama com Arminho | canal:L\xE1
+    Vem a Professora\n-Hintze Hall 3D Model - by artfletch\n-Key by Gektark\n-PSX
+    Shader Kit - by Unity Assets Store\n-Modular Railing 01 3D model - by Console
+    Art Cybernetic\n-Room_99MB 3D Model - by Mehdi Shahsavan\n-Da Vinci's - Flying
+    Machine 3D Model - by vanessalani\n-Personal Mona Lisa 3D Model - by Thomas Flynn\n-Ribauldequin
+    (Da Vinci) 3D Model - by Taylor\n-Da Vinci's Cannon 3D Model - by Dominik Bia\u0142y\n-Da
+    Vinci Bust at Powerscourt Gardens 3D Model - by jovrnalism\r\n-Gothic Window
+    3D Model - by M\xE1rio Mendes\n-Waiting Chair 3D Model - by creative_beast\n-VHS
+    3D Model - by Terizmeh\n-TV , Old TV , Retro TV 3D Model - by Denys Hroshko\n-Boxes
+    3D Model - by Hamidreza Oloumi\n\nAgradecimentos Especiais:\n- Unity Asset Store\n-
+    Sketchfab\n- Mixamo\n- Free Sound\n- Itch.io"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 45ca2e1225725ac4a81c865c408b93a4, type: 2}
   m_sharedMaterial: {fileID: -7181550369130723100, guid: 45ca2e1225725ac4a81c865c408b93a4, type: 2}
@@ -2847,7 +2847,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 54.113, y: -27.635}
+  m_AnchoredPosition: {x: -0.000011444, y: 0.0000095367}
   m_SizeDelta: {x: 886.809, y: 479.64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!4 &411413661 stripped
@@ -2892,7 +2892,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 444, y: -237.13785}
+  m_AnchoredPosition: {x: 417, y: -242.7}
   m_SizeDelta: {x: 38.0426, y: 38.8031}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &421533093
@@ -3683,7 +3683,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -443, y: -202}
+  m_AnchoredPosition: {x: -424.38, y: -239}
   m_SizeDelta: {x: 38.0426, y: 35.0788}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &516581429
