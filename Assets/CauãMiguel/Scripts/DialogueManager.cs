@@ -11,6 +11,7 @@ public class DialogueManager : MonoBehaviour
 
     [Header("Configuracoes")]
     [SerializeField] private float tempoPorFala = 3f;
+    [SerializeField] private float velocidadeDigitacao = 0.035f;
 
     public static bool IsPlaying { get; private set; }
 
@@ -41,7 +42,8 @@ public class DialogueManager : MonoBehaviour
             if (string.IsNullOrWhiteSpace(fala))
                 continue;
 
-            dialogueText.text = fala;
+            yield return StartCoroutine(DigitarTexto(fala));
+
             yield return new WaitForSecondsRealtime(tempoPorFala);
         }
 
@@ -69,7 +71,7 @@ public class DialogueManager : MonoBehaviour
             if (string.IsNullOrWhiteSpace(fala))
                 continue;
 
-            dialogueText.text = fala;
+            yield return StartCoroutine(DigitarTexto(fala));
 
             yield return new WaitForSecondsRealtime(tempoPorFala);
         }
@@ -78,5 +80,22 @@ public class DialogueManager : MonoBehaviour
 
         IsPlaying = false;
         dialogueCoroutine = null;
+    }
+
+    private IEnumerator DigitarTexto(string texto)
+    {
+        dialogueText.text = texto;
+        dialogueText.maxVisibleCharacters = 0;
+
+        dialogueText.ForceMeshUpdate();
+
+        int totalCaracteres = dialogueText.textInfo.characterCount;
+
+        for (int i = 0; i <= totalCaracteres; i++)
+        {
+            dialogueText.maxVisibleCharacters = i;
+
+            yield return new WaitForSecondsRealtime(velocidadeDigitacao);
+        }
     }
 }
