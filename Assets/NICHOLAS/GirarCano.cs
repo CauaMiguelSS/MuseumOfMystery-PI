@@ -16,19 +16,12 @@ public class GirarCano : MonoBehaviour
     void Start()
     {
         rotacaoDestino = transform.localRotation;
-
-        foreach (Collider col in GetComponentsInChildren<Collider>())
-        {
-            BotaoCano botao = col.gameObject.AddComponent<BotaoCano>();
-            botao.canoPai = this;
-        }
     }
 
     public void Girar()
     {
         if (girando) return;
 
-        // Tocar som ao girar
         if (audioSource != null && somRotacao != null)
         {
             audioSource.PlayOneShot(somRotacao);
@@ -53,19 +46,6 @@ public class GirarCano : MonoBehaviour
                 transform.localRotation = rotacaoDestino;
                 girando = false;
             }
-        }
-    }
-}
-
-public class BotaoCano : MonoBehaviour
-{
-    public GirarCano canoPai;
-
-    void OnMouseDown()
-    {
-        if (canoPai != null)
-        {
-            canoPai.Girar();
         }
     }
 }

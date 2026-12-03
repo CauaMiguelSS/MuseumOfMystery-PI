@@ -14,7 +14,7 @@ public class VictoryInteraction : MonoBehaviour
     [SerializeField] private float fadeDuration = 1.5f;
 
     [Header("Cena Final")]
-    [SerializeField] private string cenaFinal;
+    [SerializeField] private string CutsceneFinal;
 
     [Header("Controle do Jogador")]
     [SerializeField] private MonoBehaviour cameraScript;
@@ -74,6 +74,6 @@ public class VictoryInteraction : MonoBehaviour
 
         blackScreen.alpha = 1f;
 
-        SceneManager.LoadScene(cenaFinal);
+        SceneManager.LoadScene(CutsceneFinal);
     }
 }
