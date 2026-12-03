@@ -1,5 +1,7 @@
+
 using UnityEngine;
 using UnityEngine.Video;
+using System.Collections;
 
 public class VHSPlayer : MonoBehaviour
 {
@@ -8,132 +10,113 @@ public class VHSPlayer : MonoBehaviour
     [SerializeField] private TVInteraction tvInteraction;
 
     [Header("Luz da TV")]
-    [Tooltip("Luz que será ligada quando o VHS for inserido.")]
     [SerializeField] private GameObject tvLight;
 
     [Header("Configuração do VHS")]
     [SerializeField] private string vhsID = "VHS";
 
     [Header("Visual")]
-    [Tooltip("Ponto onde a fita será colocada dentro do VHS Player.")]
     [SerializeField] private Transform vhsInsertPoint;
+
+    [Header("Dica do Puzzle")]
+    [SerializeField] private CanvasGroup hintText;
+    [SerializeField] private float hintDelay = 15f;
+    [SerializeField] private float hintDuration = 20f;
+    [SerializeField] private float fadeDuration = 1f;
 
     private bool hasVHS;
 
     private void Start()
     {
         if (tvLight != null)
-        {
             tvLight.SetActive(false);
-        }
-        else
-        {
-            Debug.LogWarning(
-                "VHSPlayer: TV Light não foi configurada no Inspector!"
-            );
-        }
 
         if (tvInteraction != null)
-        {
             tvInteraction.SetTVAvailable(false);
-        }
-        else
-        {
-            Debug.LogWarning(
-                "VHSPlayer: TV Interaction não foi configurado no Inspector!"
-            );
-        }
 
         if (videoPlayer != null)
-        {
             videoPlayer.Stop();
-        }
-        else
+
+        if (hintText != null)
         {
-            Debug.LogWarning(
-                "VHSPlayer: VideoPlayer não foi configurado no Inspector!"
-            );
+            hintText.alpha = 0f;
+            hintText.gameObject.SetActive(false);
         }
     }
 
     public bool TryInsertVHS(ItemPickup item)
     {
         if (item == null)
-        {
-            Debug.LogWarning(
-                "VHSPlayer: Item recebido é nulo."
-            );
-
             return false;
-        }
 
         if (item.itemID != vhsID)
-        {
-            Debug.Log(
-                "Esse item não é uma fita VHS."
-            );
-
             return false;
-        }
 
         if (hasVHS)
-        {
-            Debug.Log(
-                "Já existe uma fita no VHS Player."
-            );
-
             return false;
-        }
 
         hasVHS = true;
 
         if (vhsInsertPoint != null)
         {
             item.transform.SetParent(vhsInsertPoint);
-
             item.transform.localPosition = Vector3.zero;
             item.transform.localRotation = Quaternion.identity;
-        }
-        else
-        {
-            Debug.LogWarning(
-                "VHSPlayer: VHS Insert Point não foi configurado."
-            );
         }
 
         item.gameObject.SetActive(false);
 
         if (videoPlayer != null)
-        {
             videoPlayer.Play();
 
-            Debug.Log(
-                "VHSPlayer: vídeo iniciado."
-            );
-        }
-
         if (tvLight != null)
-        {
             tvLight.SetActive(true);
 
-            Debug.Log(
-                "VHSPlayer: luz da TV ligada."
-            );
-        }
-
         if (tvInteraction != null)
-        {
             tvInteraction.SetTVAvailable(true);
 
-            Debug.Log(
-                "VHSPlayer: TV liberada para interação."
-            );
-        }
-
-        Debug.Log(
-            "VHS inserido! Vídeo iniciado, luz ligada e TV liberada."
-        );
+        StartCoroutine(ShowHint());
 
         return true;
+    }
+
+    private IEnumerator ShowHint()
+    {
+        if (hintText == null)
+            yield break;
+
+        yield return new WaitForSeconds(hintDelay);
+
+        hintText.gameObject.SetActive(true);
+
+        yield return StartCoroutine(FadeHint(0f, 1f));
+
+        yield return new WaitForSeconds(hintDuration);
+
+        yield return StartCoroutine(FadeHint(1f, 0f));
+
+        hintText.gameObject.SetActive(false);
+    }
+
+    private IEnumerator FadeHint(float start, float end)
+    {
+        float elapsed = 0f;
+
+        hintText.alpha = start;
+
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.deltaTime;
+
+            hintText.alpha = Mathf.Lerp(
+                start,
+                end,
+                elapsed / fadeDuration
+            );
+
+            yield return null;
+        }
+
+        hintText.alpha = end;
     }
 }
